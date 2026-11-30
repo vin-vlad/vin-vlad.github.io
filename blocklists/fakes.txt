@@ -1,6 +1,6 @@
 # fakes
-# Last updated: 2026-11-29T23:48:54.172Z
-# Entries: 10690
+# Last updated: 2026-11-30T18:44:36.671Z
+# Entries: 10692
 acc.accgn.com
 webtrader.aeratiqos.com
 de1.aiinshgits.de
@@ -16,12 +16,11 @@ gamer-held.b-cdn.net
 eu.bagsvalley.cn
 sparfuchs-vergleich.base44.app
 0dgwn.bemobtrcks.com
-www.crypto2.bnd-group.com
+crypto2.bnd-group.com
 www.bnp-coin.com
 www.bnp-otccoin.com
 liwed.boycotton.shop
 fr.brokeragea.com
-mall.cambercroft.com
 webtrader.capexgo.net
 market.cedarbourne.com
 epicooler.checkoutera.com
@@ -162,7 +161,6 @@ at.eeelgnte.shop
 www.elite-patrimoine.com
 cfd.eliteai-t.com
 store.elmleigha.com
-eshop.elvaritaro.com
 de.emmiol.com
 unser-eshop.shop.epages.de
 sovkonc.ept.se
@@ -170,6 +168,7 @@ awsea.eu.cc
 longchamp.eu.com
 longchampale.eu.com
 zaniro.eu.cc
+petsend.execturm.shop
 mob.faceyoga.fit
 market.fieldcrofton.com
 fr.finaguide.com
@@ -187,7 +186,7 @@ market.glenleigha.com
 eu.goldengoosediscount.com
 fr.grandcapital.net
 www.gravity-market.com
-www.quantum.groupe.com
+quantum.groupe.com
 adl.gwrxbt.shop
 regina-hotel-vienna.h-rez.com
 klarjm.heimsvdc.xyz
@@ -324,7 +323,7 @@ mkt.oeamtc.at
 adl.okhxm.shop
 indiafacts.org.in
 de.osmo-official.com
-www.buy-bitcoin.pagedemo.co
+buy-bitcoin.pagedemo.co
 login.parsev.com
 cs.penoxal.com
 cz.penoxal.com
@@ -352,13 +351,14 @@ shop.shinyhair.de
 shop.shopcider.com
 reviews.shopelectro.shop
 secure.shopvio.co
-www.5fdb2331d9d15.site123.me
+5fdb2331d9d15.site123.me
 638f474304a2b.site123.me
 investir-dans-l-or.site.sitekick.ai
 platform.softwarecrownex.com
 euro.stanleys1913.com
 eu.stanlyss1913.com
-www.investissement.strategie-business.com
+investissement.strategie-business.com
+investissement.svbs-ltd.com
 www.swissepargne.com
 abigo4u.symfony.nl
 the-garden-pavilions-of-sobranie-russian.eshop.t-online.de
@@ -404,16 +404,15 @@ german.zeelool.com
 adl.zixoko.shop
 01crypto.com
 0el-preiswert-kaufen.de
-1-rx-shop.com
 10xdealership.com
 123kamagra.cz
 123kamagra.net
 123kamagra.sk
+123woning.com
 1800rxonline.com
 1agamingchairs.com
 1euro.at
 1eurotip.com
-1netzteil.de
 1newstoregame.com
 1onlinejobs.com
 1preis.com
@@ -475,8 +474,6 @@ abforstwirtschaft.de
 abfuhren.de
 abipartyxxl.de
 abl-finance.com
-abodeare.com
-abodeena.com
 abodespot.com
 aboveallshop.com
 academiabeauty.online
@@ -567,6 +564,7 @@ agroelementgmbh.de
 ahp-management.com
 ai-couponeau.com
 ai-energy.net
+aiakku.de
 aichaintrader.com
 aichecker.club
 aicheleholzgmbh.de
@@ -1045,6 +1043,7 @@ autodailyreport.com
 autodisco.de
 autohaus-ferkl.de
 autohaus-keilhauer.de
+autohaus-wustenberg.de
 autohauselsdorf.de
 autohausfuerst.de
 autohausvacha.de
@@ -1616,6 +1615,7 @@ bitkelttrade.com
 bitoraxe.com
 bitportfolio.de
 bitprofix.com
+bitpsolution.com
 bitxtrad.com
 biwakstern.com
 bixvolt.com
@@ -1728,7 +1728,6 @@ boxcomedy.com
 boxinggearshopus.com
 boxinvesting.com
 boxklimade.com
-boxloadpallet.com
 boxsportversand.de
 boxspringpro.com
 boxx-container.de
@@ -1780,6 +1779,7 @@ brennholz-hofmann.de
 brennholz-konig.de
 brennholz-pellets.com
 brennholz-quelle.de
+brennholz-sale.com
 brennholz-wieslohn.de
 brennholz-world.at
 brennholz-ws.de
@@ -2042,6 +2042,7 @@ caterpillareutschlandshop.de
 caterpillarschuhe.at
 caterpillarsuomi.com
 caterpillarwien.com
+catwebshop.com
 cavedor.com
 cavissimo.com
 cavrontelyx.com
@@ -2199,7 +2200,6 @@ coffeena.de
 cogesal-miko.com
 cognissa.com
 coinbase-834859.com
-coinentvklp.top
 coinmoh.com
 coinmyo.com
 coinstancy.com
@@ -2659,7 +2659,6 @@ deutschlandtv-4k.de
 deutschtool.com
 deutwaren.de
 devalife.eu
-deweins.com
 dexer-handel.de
 dfbsports.com
 dfbworld.shop
@@ -2912,6 +2911,7 @@ easy-oel.de
 easy-software.org
 easybike24.com
 easyca.ca
+easycontainer-gmbh.de
 easyconvenient.com
 easyfastshopping.com
 easygestions.com
@@ -3002,6 +3002,7 @@ einfach-oel.com
 einfacherkredit.com
 einfachknorke.de
 einfachlagerverwaltung.de
+einfachmobel.com
 einfahbacken.de
 einkaufsplattform-driver.de
 einschraubschlauch.com
@@ -3016,7 +3017,6 @@ eisner-kollegen.de
 eizdqukh.shop
 ekdlwhph.shop
 eku-handel.de
-ekzsale.shop
 elanova.eu
 elbtal-kids.de
 eldestore.de
@@ -3127,6 +3127,7 @@ energietoolbox.de
 engelhardt-holzhandlung.de
 engeliebe.de
 engerer-handel.de
+enginflux.at
 englandsoccerfanstore.com
 eniam.com
 enoughstuff.at
@@ -3647,7 +3648,6 @@ forstbetriebstarkholz.de
 forstbrennholz.de
 forstx.org
 fortagefundsmgmt.com
-fortis-heizoel.de
 fortis-prime.com
 fortuna-invest.com
 foryourwell.com
@@ -3769,6 +3769,7 @@ gain-deals.de
 gainexo.com
 gainful-markets.com
 gaingeneratorpro.de
+galabau-brennholz.com
 galaxygroup.io
 galera-markt.com
 galerieoswald.de
@@ -3830,7 +3831,6 @@ garten66.ch
 gartenaccessoiresshop.com
 gartenbarriere.com
 gartenbau-service.de
-gartenbaukunster.de
 gartenbaurheinruhr.de
 gartenbedarf-online.com
 gartenbiliger.com
@@ -3931,6 +3931,7 @@ gebrauchtwagengarching-sixt.de
 gebrauchtwagenzuverkaufen.com
 gefenstert.de
 gefrints.com
+geisleranhanger.de
 geldermans.com
 gelschuhe.de
 gelvibe.de
@@ -4317,7 +4318,6 @@ gwspbuy.shop
 gym-base.de
 gym-experte.de
 gym-nation.de
-gym2goshop.de
 gymiva.com
 gymplaza.net
 gymsharkbutikkoslo.com
@@ -4328,7 +4328,6 @@ h25casinoonline.org
 haarpflegehaut.com
 haarprofis.com
 habitataro.com
-habitatero.com
 habitatovae.com
 hagebauu.com
 hagedornmode.de
@@ -5377,7 +5376,6 @@ kamikfinland.com
 kamiksuomi.com
 kaminexpertstore.com
 kamingmbh.de
-kaminholz-deppes.com
 kaminholz-premium.de
 kaminholz-wohnort.com
 kaminholzbeumer.de
@@ -5416,6 +5414,7 @@ karmavana.de
 karmikrituals.shop
 karnevalkostum.com
 karrierevonzuhause.de
+kartensammlungen.com
 kasami.shop
 kashkeman-handel.de
 kasynaonlineranking.net
@@ -5614,7 +5613,6 @@ korbheld.de
 korfys.shop
 korumde.com
 korvenox.com
-kosecikva.com
 koupit-kamagra-viagra.online
 koupit-pilulky.com
 koupit-pilulky.cz
@@ -5754,7 +5752,6 @@ lapella.nl
 laptop-akkus.de
 laptopbatterie.ch
 lapupoo.com
-larevixinvest-de.com
 laro.co
 lascanamode.com
 laserengraverstore.com
@@ -6272,8 +6269,10 @@ mattelverkauf.de
 maturepornbeauty.shop
 mauersberger-rechtsanwalt.de
 mauserbau.de
+maveroflipatm.com
 mavicsale.com
 maviele.com
+mavordenoatm.com
 max-apteka.pl
 maxartstore.com
 maxcapitalkredit.de
@@ -6736,6 +6735,7 @@ msc-beratung.de
 msf.global
 msfranceexport.com
 mstf.de
+msw-handel.de
 mt4invest.com
 mtbandroad.com
 mtbrennholz.com
@@ -6761,7 +6761,6 @@ mullvadvpnofficial.com
 multicoin-invest.com
 multione.net
 multitrim.shop
-mundinhoabc.com
 mundoeletricamotos.com
 mundschutzhalter.net
 munitionsladen.de
@@ -7010,6 +7009,7 @@ nordic-pellets.de
 nordichomeliving.com
 nordmagne.com
 nordoil.de
+nordroestkaffee.shop
 nordsee-agrar.com
 nordstolz.com
 nordza.de
@@ -7147,7 +7147,6 @@ off-campus.co
 offerpaint.com
 officeway.net
 officialdtspharmacy.shop
-officialdubaichocolate.shop
 officialfixdessertchocolatier.com
 officialrenewritualsupplement.shop
 offshorecheapmeds.com
@@ -7479,7 +7478,6 @@ peelerrabatt.de
 pegasus-invest.com
 pehkonenbrennholz.de
 pelkruvilanz.at
-pellertrading.online
 pellet-haus.com
 pelletexpressitalia.com
 pelletkraft.de
@@ -7883,6 +7881,7 @@ quechimbashops.com
 queen-sparkles.com
 quellshop.de
 quendora.com
+quendronal.com
 quentisolarveix.de
 quickdocumentgenerator.com
 quickoel.com
@@ -7945,7 +7944,6 @@ ramo-investezza.com
 ranari.de
 rangnau-versand.de
 rannyasbeauty.com
-rapp-brennholz.com
 rasen-profis.de
 rasen-traktor.com
 rasen24.com
@@ -7968,7 +7966,6 @@ rauchen-jetzt.de
 raum-lust.de
 raumbauteile.com
 raumduftpflegebedarf.com
-raumgartenwerk.de
 ravenciax.shop
 raytomore.com
 razys.de
@@ -8379,6 +8376,7 @@ sauvequipeut-online.com
 savetheduckde.com
 savingstsunami.com
 saynebeauty.com
+sbhbrennholzhandelug.de
 sbk-hoffmeyer.de
 sboxcontainers.com
 sbtbdcdv.shop
@@ -8451,7 +8449,6 @@ schwimmbadwelt.com
 schwimmschuh.com
 scidetrezenvy.com
 scieriesaugues.de
-scimonge.com
 scooter-chip.de
 scoover-handel.de
 scoterwelt.com
@@ -8512,10 +8509,10 @@ servicegartenpflegesaleh.de
 servicehanschen-kg.com
 servicejardina.com
 servicesdentaire.com
-sevatrix.com
 sevenfiguresolar.com
 seveninter.com
 sevillafanshop.de
+sfraldruko.at
 sfzvoutw.shop
 sgtruffe.com
 shaarks.com
@@ -8662,6 +8659,7 @@ simsino-online.de
 sinarbrand.com
 singlespeedde.com
 sinhala.de
+sissoko-keita.com
 sissyssoapswholesale.com
 sitepharmacom.com
 sixbaby.xyz
@@ -9179,7 +9177,6 @@ swagpflege.de
 swankmensfashiona.shop
 swapmaxair.com
 swatchs-outlet.de
-swatpants.com
 swedishwild.shop
 sweet-dealz.com
 sweetsaltysale.com
@@ -9198,6 +9195,7 @@ sydneypools1.net
 sydpark.de
 synizesis.com
 synthalora-ai.fr
+syselforst.cz
 system-capital.org
 systemgram.com
 sz-fishing.de
@@ -9291,7 +9289,6 @@ technologykr.com
 technopers.com
 techsupportchat.de
 techswap.de
-techtaskforcede.works
 techtraum.com
 techviy.com
 tedbakereesti.com
@@ -9311,6 +9308,7 @@ tektronix-gmbh.com
 tele-mag.de
 telecarsten-shop.de
 telekom-dresden.de
+telesys-market.com
 teller-store.com
 tellidex.io
 telttamyyda.com
@@ -9326,6 +9324,7 @@ terrariumhaustiere.com
 terrassenmatte.de
 terraviva-gartenbau.de
 terremassif.com
+tervandoka.com
 tervenox.com
 testereo.com
 testorino.de
@@ -9934,7 +9933,6 @@ vejatenis.com
 vejazapatoscolombia.net
 velamostore.com
 velenza.de
-velionpartner.net
 velorawellnessshop.com
 velorgain.com
 veloroil.de
@@ -9942,6 +9940,7 @@ veloxapk.store
 veloxstoreofficial.com
 velozenit.com
 velqirastore.com
+veltriscapital.com
 veluflex.com
 vema-elektro.de
 vendit24.de
@@ -10026,11 +10025,11 @@ vintagetechsavvydealsgrou.shop
 vintedreselling.eu
 vinvestissement.com
 vinvieux.com
-vionicmexico.com
 vipbinary.com
 viraltiktokshop.com
 vircominfo.de
 vircomtechnik.de
+virelagentatm.com
 virgoexpress.com
 viroset.store
 virtualgift-online.com
@@ -10046,8 +10045,8 @@ visvishengelsnl.com
 vita-pflege.de
 vitacola-gratis.de
 vitafeetdeu.com
-vitaldelikatesse.com
 vitalhalm.com
+vitaminedirekt.com
 vitrinaox.de
 vitusia.com
 vivabikes.de
@@ -10322,6 +10321,7 @@ westensale.com
 wester-finance.com
 western-cowboy-shop.de
 westerncowboyboot.com
+westflethpassage.shop
 westkurveretro.futbol
 westri.top
 wfh-markt.de
@@ -10479,6 +10479,7 @@ xlumina.at
 xlumina.de
 xlzonrng.shop
 xmadramen.club
+xmasschmuck.com
 xmb.cc
 xn--aloyogamnchen-3ob.de
 xn--axelarigatokbenhavn-67b.com
@@ -10586,6 +10587,7 @@ zalo-web.me
 zaloweb.me
 zaloweb.pro
 zaloweb.vn
+zalvori.com
 zanevipshop.com
 zanexarolu.com
 zaqqshoes.com
@@ -10676,6 +10678,7 @@ zuhauseklima.shop
 zukunftshelden.shop
 zukunftswerkstatt360.de
 zularo.de
+zulveninvestatm.com
 zumaro.de
 zumil.de
 zurbrueggende.com
@@ -10687,7 +10690,6 @@ zwergspitzpomeranian.com
 zycrian.com
 zymrgccx.shop
 zyoepnol.shop
-zyphorbit-at.com
 zyronpaneele.com
 zzpnuwtg.shop
 zzsvqgva.shop
