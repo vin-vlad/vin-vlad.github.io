@@ -1,6 +1,6 @@
 # anti-piracy
-# Last updated: 2026-12-05T15:22:27.045Z
-# Entries: 63697
+# Last updated: 2026-12-05T23:54:38.011Z
+# Entries: 63726
 bt2.080609.xyz
 hichemtigsetorgy.0fees.net
 planetdl.0fees.net
@@ -501,6 +501,8 @@ tracker.digitalcore.club
 www2.digitaldistractions.org
 kinoger.disqus.com
 tracker.dix.tf
+ns1.djconway.com
+ns2.djconway.com
 bt.dl1234.com
 tracker.dler.com
 tracker2.dler.com
@@ -1012,10 +1014,10 @@ ettv.nocensor.biz
 htz3.noho.st
 canardscitrons.nohost.me
 ssb14.nohost.me
-www.nortorrent.town
 tracker.novy.vip
 warezz.now.sh
 tracker.npupt.com
+tracker.nrx.me
 retracker.nts.su
 tracker.nucozer-tracker.ml
 web1.nugs.net
@@ -1255,6 +1257,7 @@ tracker.teambelgium.net
 milanesitracker.tekcities.com
 retracker.telecom.by
 94-227-232-84.access.telenet.be
+tracker.tfile.co
 bt1.the9.com
 torrent.thegreatbeyond.net
 tracker.theoks.net
@@ -1652,6 +1655,7 @@ tracker.zum.bi
 0soap2day.site
 0soap2days.com
 0soap2dayto.com
+0xffff.icu
 1-1lordfilm.xyz
 1-2-3movies.com
 1-lordfilm.lol
@@ -5390,6 +5394,7 @@ animeua.club
 animeultima.to
 animeunity.at
 animeunity.homes
+animevakti.com
 animevalve.xyz
 animevegetarian.xyz
 animeverse.to
@@ -8161,6 +8166,7 @@ ccracks.com
 ccuevana.art
 ccuevana.uk
 ccuevana3.onl
+ccuevana3.skin
 ccuevana3.surf
 cda-hd.cc
 cdcovers.cc
@@ -9448,6 +9454,7 @@ coflix2.com
 coflix2.net
 coflixfr.stream
 coflixfr-vf.lol
+coflixhd.com
 coflixhd.de
 coflixtv.buzz
 coflixtv.cfd
@@ -9907,6 +9914,7 @@ cuevanahd3.com
 cuevanamax.com
 cuevanamx.com
 cuevanamx.org
+cuevanaoficial.fun
 cuevanaplus.pro
 cuevanapro.online
 cuevanapro3.com
@@ -11068,6 +11076,7 @@ dizipal2160.com
 dizipal2161.com
 dizipal2162.com
 dizipal2163.com
+dizipal2164.com
 dizipal2167.com
 dizipal22.com
 dizipal2200.com
@@ -12899,6 +12908,7 @@ emperor-new-groove-lordfilm.cam
 emperor-new-groove-lordfilm.top
 empire-stream.com
 empire-streaminx.site
+empirestreaming.bar
 empirestreaming.site
 empirestreaming.space
 empirestreamings.live
@@ -14450,7 +14460,6 @@ flemmix.life
 flemmix.living
 flemmix.me
 flemmix.men
-flemmix.mom
 flemmix.monster
 flemmix.mov
 flemmix.name
@@ -14504,6 +14513,7 @@ flickystream.com
 flickystream.mov
 fliesh-lordfilme.ru
 flight-2012-lordfilm.top
+flimmerstube.com
 flixanity.site
 flixanity.xyz
 flixarena.cyou
@@ -15261,6 +15271,7 @@ footfytv.live
 footybite.bz
 footybite.cc
 footybite.com
+footybite.futbol
 footybite.io
 footybite.life
 footybite.one
@@ -16011,6 +16022,7 @@ futbollibretv.bet
 futbollibretv.foundation
 futbollibretv.lol
 futbollibretv.space
+futbollibretv.world
 futbollibretvapp.com
 futbollibretvgol.org
 futbollibretvplay.org
@@ -17771,7 +17783,9 @@ guardaserietv.cc
 guardaserietv.com
 guardaserietv.courses
 guardaserietv.homes
+guardaserietv.lat
 guardaserietv.makeup
+guardaserietv.mom
 guardaserietv.online
 guardaserietv.pics
 guardaserietv.pro
@@ -20092,6 +20106,7 @@ il-geniodellostreaming.work
 ilcorsaronero.info
 ilcorsaronero.link
 ilf.net
+ilgeniodellostreaming.bar
 ilgeniodellostreaming.be
 ilgeniodellostreaming.beauty
 ilgeniodellostreaming.beer
@@ -20512,6 +20527,7 @@ isohunt.nz
 isohunt.to
 isohunt.tv
 isohunt2.net
+isohunts.to
 ispania-lordfilm.ru
 ispaniia-lordfilm.ru
 ispanskie-filmy-lordfilm.ru
@@ -22006,6 +22022,7 @@ kjerri-lordfilm.cfd
 kjerry-lordfilm.cfd
 kjw-lordfilm.ru
 kkasl-lordfilm.ru
+kkiste.asia
 kkiste.autos
 kkiste.bio
 kkiste.camp
@@ -23892,8 +23909,6 @@ lordfilm.limited
 lordfilm.llc
 lordfilm.lol
 lordfilm.london
-lordfilm.luxe
-lordfilm.luxury
 lordfilm.media
 lordfilm.men
 lordfilm.mobi
@@ -29101,7 +29116,6 @@ lordfilmglkn.biz
 lordfilmgloo.lat
 lordfilmglory.click
 lordfilmglow.lol
-lordfilmglowing.cfd
 lordfilmglw.lat
 lordfilmglx.life
 lordfilmglz.lol
@@ -35665,7 +35679,6 @@ lordfilmtriumph.click
 lordfilmtrm.icu
 lordfilmtrm.life
 lordfilmtroe.lol
-lordfilmtropes.cfd
 lordfilmtrt.life
 lordfilmtru.lat
 lordfilmtruj.lat
@@ -40678,7 +40691,6 @@ motchill1.vip
 motchill10.app
 motchill10.com
 motchill10.online
-motchill14.net
 motchill19.org
 motchill2.mom
 motchill2.net
@@ -44203,6 +44215,7 @@ nextgenroms.com
 nextmovie.online
 nextorrent.store
 nextorrent.town
+nextream.click
 nextwap.net
 nexus-games.net
 nexusgames.to
@@ -46257,9 +46270,11 @@ pelisflix2.xyz
 pelisflix20.best
 pelisflix20.bio
 pelisflix20.biz
+pelisflix20.buzz
 pelisflix20.click
 pelisflix20.com
 pelisflix20.help
+pelisflix20.icu
 pelisflix20.info
 pelisflix20.ink
 pelisflix20.legal
@@ -46271,6 +46286,7 @@ pelisflix20.one
 pelisflix20.pw
 pelisflix20.rest
 pelisflix20.run
+pelisflix20.top
 pelisflix20.uno
 pelisflix20.wiki
 pelisflix20.xyz
@@ -46633,6 +46649,7 @@ pinoymovieshub.tv
 pinoymovieshub.win
 pinoysflixtv.net
 pinoytorrents.net
+pioneerfutbol.org
 pioneersoap.com
 pipec-kick-ass-lordfilm.ru
 pipec-kick-assd-lordfilm.ru
@@ -46738,6 +46755,7 @@ piratebrowser.com
 piratecity.net
 pirateclub.hu
 pirateiro.com
+piratenow.xyz
 piratenproxy.nl
 piratepc.me
 piratepirate.net
@@ -46770,6 +46788,7 @@ pirates-zone.co
 piratesbay.sbs
 piratesbaycc.com
 pirateshit.com
+piratestreaminghd.space
 piratetoday.xyz
 piratetorrent.org
 pirateworld.org
@@ -48217,6 +48236,7 @@ putlocker.biz
 putlocker.blue
 putlocker.buzz
 putlocker.care
+putlocker.cfd
 putlocker.club
 putlocker.com
 putlocker.company
@@ -50034,6 +50054,7 @@ selezen.club
 selezen.net
 selezen.top
 sellitorrentitli.com
+sellitorrentnow.com
 sem-lordfilm.ru
 sem-lordfilme.ru
 sem-smertnih-grehove-lordfilm.ru
@@ -51076,6 +51097,7 @@ skymovieshd.club
 skymovieshd.co
 skymovieshd.credit
 skymovieshd.cyou
+skymovieshd.diy
 skymovieshd.foo
 skymovieshd.forex
 skymovieshd.forum
@@ -53160,6 +53182,7 @@ starckfilmes-v30.com
 starckfilmes-v31.com
 starckfilmes-v32.com
 starckfilmes-v33.com
+starckfilmes-v34.com
 starckfilmesbr.com
 starckfilmesnet.com
 stardiima.top
@@ -53183,6 +53206,7 @@ starshare.ro
 starshareiptvofficial.online
 starship-troopers-lordfilm.sbs
 startflix.site
+startmystreaming.com
 startseite.cc
 startseite.to
 starwaars-lordfilm.ru
@@ -53730,6 +53754,7 @@ streamingcommunityz.bet
 streamingcommunityz.bid
 streamingcommunityz.bio
 streamingcommunityz.biz
+streamingcommunityz.boats
 streamingcommunityz.bond
 streamingcommunityz.boo
 streamingcommunityz.build
@@ -53760,6 +53785,7 @@ streamingcommunityz.food
 streamingcommunityz.fun
 streamingcommunityz.garden
 streamingcommunityz.gay
+streamingcommunityz.gives
 streamingcommunityz.gripe
 streamingcommunityz.health
 streamingcommunityz.help
@@ -53778,6 +53804,7 @@ streamingcommunityz.llc
 streamingcommunityz.locker
 streamingcommunityz.lol
 streamingcommunityz.luxe
+streamingcommunityz.men
 streamingcommunityz.miami
 streamingcommunityz.moe
 streamingcommunityz.motorcycles
@@ -56291,7 +56318,6 @@ torrent-9.lol
 torrent-9.mom
 torrent-anime.pro
 torrent-anlagholm.com
-torrent-avenue.com
 torrent-bajaj-hatia-ranchi.com
 torrent-bajaj-main-road-ranchi.com
 torrent-best.net
@@ -56974,7 +57000,6 @@ torrentkitty.top
 torrentkitty.tv
 torrentkitty.xyz
 torrentkitty-pro.com
-torrentkittyba.xyz
 torrentkittyhub.com
 torrentkittyurl.com
 torrentlabs-demo11.online
@@ -57943,6 +57968,7 @@ transformmer-lordfilm.ru
 transformmers-lordfilm.ru
 transforrmery-lordfilms.ru
 transmissionbt.com
+transofanime.com
 transylvania-hotel-lordfilm.top
 trantor.is
 trassa-60-smotret-lordfilm2.ru
@@ -57951,6 +57977,7 @@ trassa-lordfilms.ru
 trassa-serial-lordfilm.ru
 travel-lordfilm.ru
 travmatologicheskij-centr-lordfilm3.ru
+treamingcommunitys.it
 treasure-planet-lordfilm.sbs
 treasury-warez.xyz
 trec.to
@@ -59463,6 +59490,7 @@ vegamovies.apartments
 vegamovies.archi
 vegamovies.art
 vegamovies.asia
+vegamovies.associates
 vegamovies.autos
 vegamovies.baby
 vegamovies.bar
@@ -59555,6 +59583,7 @@ vegamovies.im
 vegamovies.immobilien
 vegamovies.info
 vegamovies.international
+vegamovies.investments
 vegamovies.io
 vegamovies.is
 vegamovies.ist
@@ -59568,6 +59597,7 @@ vegamovies.lease
 vegamovies.li
 vegamovies.life
 vegamovies.lifestyle
+vegamovies.limited
 vegamovies.live
 vegamovies.living
 vegamovies.locker
@@ -61015,6 +61045,7 @@ warez-x.xyz
 warez-xr.xyz
 warez2.xyz
 warez3dworld.site
+wareza.net
 wareza.shop
 wareza-shop.com
 warezaccess.com
@@ -61049,6 +61080,7 @@ warezdownload.shop
 warezdownload.xyz
 warezdownloads.info
 warezee.com
+warezela.com
 warezemode.homes
 warezen.shop
 warezeno.com
@@ -61225,8 +61257,6 @@ watchmovierulz.blue
 watchmovierulz.cab
 watchmovierulz.cafe
 watchmovierulz.co
-watchmovierulz.fail
-watchmovierulz.fish
 watchmovierulz.haus
 watchmovierulz.irish
 watchmovierulz.jetzt
@@ -62507,7 +62537,6 @@ yomovies.style
 yomovies.tax
 yomovies.taxi
 yomovies.team
-yomovies.tech
 yomovies.today
 yomovies.uno
 yomovies.ventures
