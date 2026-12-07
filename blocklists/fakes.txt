@@ -1,6 +1,6 @@
 # fakes
-# Last updated: 2026-12-06T15:25:18.442Z
-# Entries: 10496
+# Last updated: 2026-12-06T23:59:44.981Z
+# Entries: 10500
 acc.accgn.com
 webtrader.aeratiqos.com
 de1.aiinshgits.de
@@ -905,6 +905,7 @@ arin-solar.ch
 arkalogistic.top
 arkamgym.com
 arketrabatt.de
+arlequinfinance.com
 arlequininvest.io
 armodafinil.cz
 armodamunchen.de
@@ -1636,7 +1637,6 @@ blundstonedeutschland.de
 bluttestzuhause.com
 bmgebaeudereinigung.de
 bmn-online.de
-bms-promaschinen.com
 bmwadvent.com
 bmwmt2026online.com
 bnp-otc.com
@@ -2323,6 +2323,7 @@ csbclo.de
 csbsts.site
 cschwindt24.de
 csschwindt.de
+ct-broker.com
 ctbike.pl
 cterfilk.monster
 ctoption.com
@@ -3264,6 +3265,7 @@ excite-anhaenger.de
 excitingmarkets.com
 exclusive-keys.de
 exclusiveskis.com
+exfinances.com
 exklusiv-online.de
 exklusivendesign.com
 exklusivrad.de
@@ -3600,7 +3602,6 @@ forgeboxcontainers.com
 formalot.com
 formeri.shop
 fornialegnaaccessori.com
-foronhausgeraete.de
 forsaleinthebahamas.com
 forstbetriebstarkholz.de
 forstbrennholz.de
@@ -4462,7 +4463,6 @@ heizgut24.com
 heizhandel.de
 heizholz-express.com
 heizholzbrikett.de
-heizholzkonig.de
 heizio.de
 heiziva.de
 heizix.de
@@ -4724,6 +4724,7 @@ homenestlyauralab.com
 homeoffice--jobs.de
 homeofficekarriere.de
 homeofficeradar.de
+homersport.de
 homestorex.com
 homesupplybest.com
 homesupplymarket.com
@@ -5483,6 +5484,7 @@ klingerdirndl.com
 klm-personal.net
 klonl.shop
 km-baumarkt.de
+kmgr.store
 kmgr-shop.com
 kmotorrad.de
 kna-99.buzz
@@ -6018,6 +6020,7 @@ luxurypillows.pk
 luxushangematten.com
 luxusleuchten.com
 luxydiamonds.com
+luzuna.com
 lvm-capital.com
 lxxwpcvd.shop
 lydevmkt.shop
@@ -6197,6 +6200,7 @@ maxmotocenter.com
 maxpotenz.de
 mbh-container.de
 mbike-jena.de
+mc-brennholz.com
 mcafinances.com
 mcbrennholzgifhorn.com
 mccoyn.com
@@ -6424,7 +6428,6 @@ missmodaberlin.de
 misterhaushalt.de
 mitarbeiiterangebote.de
 mitchellandness-de.com
-mitsubishiautopartsshop.com
 mivrex.com
 mixenruhren.de
 mixerie.de
@@ -6621,6 +6624,7 @@ mounjaflow.de
 mountainbike-hotel-harz.de
 mountainbikerabatt.com
 mountainebikeprices.com
+moveislar.com
 movementkoeln.de
 mowaconcept.com
 moxonline.de
@@ -7316,6 +7320,7 @@ pandabrokersvip.com
 pandora-at.at
 pandora-deutschland.de
 pandora-outlet.de
+pandorade.de
 pandoras-outlet.com
 panelaeki.de
 pankratiusgarten.de
@@ -7623,7 +7628,6 @@ pridesaunaclub.com
 prima-sport.de
 primada.de
 primalekarna.com
-primavo24.de
 prime-analytics.de
 prime-deutschland.com
 prime-smog.com
@@ -7804,7 +7808,6 @@ radrudel.de
 radselect.de
 radsport-viernheim.de
 radteiledeal.com
-radtrikotoutlet.de
 radtrikottourdefrance.de
 radverkauf.com
 radzeit.com
@@ -8319,6 +8322,7 @@ scotlandnewstoday.com
 scoutandspark.shop
 scpieurope.com
 screenacy.co
+screenfreedays.com
 screenwithenvy.de
 sdjiy.shop
 se-sthqntm-64.com
@@ -8347,6 +8351,7 @@ selbsthilfegruppekonstant.de
 select-football.com
 selectedmedsonline.com
 sellano.de
+sellhqvs.best
 selorentiva.com
 selvorinai.net
 selwynmelis.com
@@ -8838,7 +8843,6 @@ standesamtportal.com
 standesamturkunde.de
 standpellet.de
 standprofi.com
-stanley1913.com
 stanleycupthailand.com
 stanleydeutschlandshop.de
 staplerbatterien.de
