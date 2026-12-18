@@ -1,5 +1,5 @@
 # popup-ads
-# Last updated: 2026-12-18T12:14:26.171Z
+# Last updated: 2026-12-18T21:42:48.087Z
 # Entries: 71359
 ads.123net.jp
 s.18ramp.com
