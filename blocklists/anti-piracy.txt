@@ -1,6 +1,6 @@
 # anti-piracy
-# Last updated: 2026-12-22T00:12:35.593Z
-# Entries: 63894
+# Last updated: 2026-12-22T13:42:16.412Z
+# Entries: 63885
 bt2.080609.xyz
 hichemtigsetorgy.0fees.net
 planetdl.0fees.net
@@ -1209,11 +1209,13 @@ tr.torland.ga
 tracker.torr9.net
 archive.torrentonline.cc
 coeus.torrentonline.cc
+hidden.torrentonline.cc
 node01.torrentonline.cc
 obey.torrentonline.cc
 whybother.torrentonline.cc
 tracker.torrentparty.com
 tracker.torrentseeds.org
+t1.torrentstream.org
 http1.torrust-tracker-demo.com
 udp1.torrust-tracker-demo.com
 chihaya.toss.li
@@ -2419,6 +2421,7 @@ tracker.zum.bi
 123movieshd.buzz
 123movieshd.casa
 123movieshd.cc
+123movieshd.cfd
 123movieshd.click
 123movieshd.club
 123movieshd.cyou
@@ -3417,7 +3420,6 @@ tracker.zum.bi
 3dmgame.com
 3dsdb.com
 3dsiso.com
-3dsroms.org
 3esk.onl
 3film-lordfilm.ru
 3isk.biz
@@ -4574,7 +4576,6 @@ altadefinizionegratis.buzz
 altadefinizionegratis.cafe
 altadefinizionegratis.casa
 altadefinizionegratis.cc
-altadefinizionegratis.cfd
 altadefinizionegratis.city
 altadefinizionegratis.cloud
 altadefinizionegratis.club
@@ -9313,7 +9314,6 @@ cmovies.is
 cmovies.mobi
 cmovies.one
 cmovies.sbs
-cmovies.so
 cmovies.space
 cmovies.watch
 cmovieshd.buzz
@@ -14167,6 +14167,7 @@ filmsenzalimiti.help
 filmsenzalimiti.info
 filmsenzalimiti.io
 filmsenzalimiti.it
+filmsenzalimiti.me
 filmsenzalimiti.mom
 filmsenzalimiti.name
 filmsenzalimiti.online
@@ -17612,7 +17613,6 @@ govoryashchaya-s-prizrakami-lordfilm3.ru
 govoryashchiy-tom-multik-lordfilm.ru
 goward-lawkraft-lordfilme.ru
 gowarez.xyz
-gowatchseries.ac
 gowatchseries.co
 gowori-da-lordfilme.ru
 goworyashchaya-prizrakami-lordfilme.ru
@@ -25058,7 +25058,6 @@ lordfilm000.top
 lordfilm001hd.lat
 lordfilm008.top
 lordfilm01.digital
-lordfilm011.sbs
 lordfilm01w.lol
 lordfilm02.top
 lordfilm039.lol
@@ -25125,7 +25124,6 @@ lordfilm11.digital
 lordfilm11.help
 lordfilm11.pro
 lordfilm111.lol
-lordfilm111.sbs
 lordfilm111xl.lol
 lordfilm113xl.lol
 lordfilm11ru.top
@@ -25328,7 +25326,6 @@ lordfilm228.lol
 lordfilm22o.live
 lordfilm23.help
 lordfilm231.lol
-lordfilm234.sbs
 lordfilm234x.lol
 lordfilm23xs.lat
 lordfilm24.monster
@@ -25699,7 +25696,6 @@ lordfilm6gg.lol
 lordfilm6gl.lol
 lordfilm6jg.lol
 lordfilm6n5.live
-lordfilm6r.lol
 lordfilm6r0.lol
 lordfilm6t2.icu
 lordfilm6v2nw.icu
@@ -34792,7 +34788,6 @@ lordfilmsigt.lol
 lordfilmsiiy.lol
 lordfilmsij.lat
 lordfilmsilo.biz
-lordfilmsilver.cfd
 lordfilmsin.top
 lordfilmsinica.icu
 lordfilmsiow.live
@@ -35457,7 +35452,6 @@ lordfilmtekk.lol
 lordfilmtelega.top
 lordfilmtelescope.sbs
 lordfilmtemporary.top
-lordfilmtender.top
 lordfilmtenl.lol
 lordfilmtenn.icu
 lordfilmtent.biz
@@ -40130,7 +40124,6 @@ mkfs.ru
 mkvcage.com
 mkvcage.ws
 mkvcinema.best
-mkvcinema.bet
 mkvcinema.casa
 mkvcinema.lol
 mkvcinema.my
@@ -40778,7 +40771,6 @@ motchilld.mom
 motchilld.now
 motchilld.one
 motchilld.top
-motchilld.vip
 motchillda.net
 motchillday.org
 motchillde.net
@@ -40920,7 +40912,6 @@ motchillk.fun
 motchillk.live
 motchillk.lol
 motchillk.media
-motchillk.mom
 motchillk.movie
 motchillk.online
 motchillk.org
@@ -42991,7 +42982,6 @@ mycimaa.bond
 mycimaa.com
 mycimaa.mom
 mycimaa.monster
-mycimaa.rest
 mycimaa.sbs
 mycimaa.top
 mycimaa.tube
@@ -43983,6 +43973,7 @@ nesfiles.com
 net-smotret-lordfilm.ru
 net123movies.com
 net123movies.xyz
+net20.cc
 net2025.cc
 net27.cc
 net3lix.com
@@ -46865,6 +46856,7 @@ piraty-opasnogo-morya-kapitan-klyk-lordfilm3.ru
 pirlog.com
 pirlotv.football
 pirlotv.fr
+pirlotvenhd.org
 pirlotvhd.online
 pirvox.net
 pischeblok-lordfilme.ru
@@ -49708,7 +49700,6 @@ rysallochkaa-lordfilm.ru
 ryssallochka-lordfilms.ru
 rythmikkiste.fun
 rytsar-semi-korolevstv-lordfilm.cfd
-rytsar-semi-korolevstv-lordfilm.online
 rytsarsemi-korolewstw-lordfilm.ru
 ryuanime.com
 s-chego-nachinayetsya-rodina-lordfilm.ru
@@ -61690,7 +61681,6 @@ wifi4games.com
 wifi4games.net
 wifistruggles.com
 wiflix.bet
-wiflix.life
 wiflix.org
 wiflix.pw
 wiflix.voto
@@ -61818,6 +61808,7 @@ wolf-meesing-lordfilm.ru
 wolf-mesing-lordfilms.ru
 wolf-messing-lordfilms.ru
 wolf-of-wall-street-lordfilm.ru
+wolfbits.org
 wolk-kozlyat-lordfilme.ru
 wolk-wallstreet-lordfilme.ru
 wolshebnoe-derewo-lordfilme.ru
