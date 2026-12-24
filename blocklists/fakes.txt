@@ -1,6 +1,6 @@
 # fakes
-# Last updated: 2026-12-23T22:41:29.151Z
-# Entries: 9670
+# Last updated: 2026-12-24T13:30:08.440Z
+# Entries: 9668
 trade-republic.acces-online.com
 webtrader.aeratiqos.com
 de1.aiinshgits.de
@@ -156,7 +156,6 @@ longchamp.eu.com
 longchampale.eu.com
 zaniro.eu.cc
 mob.faceyoga.fit
-market.fieldcrofton.com
 fr.finaguide.com
 webtrader.finaurex.org
 fr.fundiza.com
@@ -166,7 +165,6 @@ web13741.cweb05.gamingcontrol.de
 shop.garten-forst-technik-demmel.de
 nss.gevestor.de
 market.glenleigha.com
-linklock.glycdolt.shop
 fr.grandcapital.net
 quantum.groupe.com
 adl.gwrxbt.shop
@@ -394,7 +392,6 @@ eu.zooplusclub.com
 21shoesshop.com
 24-fahrradladen.com
 24-modellstore.com
-24-pharm.com
 247blue.de
 24bauhandwerkerfabrik.com
 24med.net
@@ -887,7 +884,6 @@ ashibellebeauty.com
 ashvillecustomsaunas.com
 asiaingeschaft.com
 asiakuecheerlangen.de
-asics-sale.de
 asicsde.de
 asicsdeutschland.de
 asicskuwaitsale.com
@@ -1139,7 +1135,6 @@ baumgarten.ch
 bauprofimaschinen.com
 baushopping.com
 baustellenbedarfrabatt.com
-baustoffe-sales.com
 baustoffekaufen.com
 baustoffestore.com
 baustoffstore.com
@@ -1607,7 +1602,6 @@ brenn-holzinger.at
 brenner-berlin.com
 brennholz-anhaenger.de
 brennholz-brennstoff.com
-brennholz-emsland.de
 brennholz-forstservice-gilbert.de
 brennholz-friedrich.com
 brennholz-hans.de
@@ -1806,6 +1800,7 @@ capeshops.de
 capital-bltd.net
 capital-rvg.com
 capitalcourtage.com
+capitalexpressmetatrade.net
 capitalfrance.fr
 capitalgiftsoutlet.com
 capitalpluspltd.com
@@ -1976,6 +1971,7 @@ cleaningproductsshop.com
 cleanserprada.com
 clearmarket-europe.com
 clearmarketeurope.com
+clever-power.de
 clic-fenetressarl.de
 clicfenetres-sarl.de
 click-earn.to
@@ -2288,7 +2284,6 @@ dealviral.de
 dealwiththefeels.org
 deaspierhireworks.works
 debot-maschinen.de
-decantersale.com
 decohousely.com
 decokento.com
 deconestprolab.com
@@ -3001,6 +2996,7 @@ evo-pharmacy.com
 evolgrafix.de
 evoqueebikeshop.shop
 evoragaming.com
+ewigerbund.org
 ewzmvasz.shop
 exakubusinessclub.com
 excelia.net
@@ -3117,7 +3113,6 @@ fargo-global.com
 farma-europe.com
 farmaed.com
 fashiongirl24.de
-fashionlink.store
 fashionwork.shop
 fasoo.de
 fassungakku.com
@@ -4035,6 +4030,7 @@ hauspellets.de
 haustechnik.deals
 haustechnik-muenchen.de
 haustechnikmeine.de
+haustieralles.com
 haustierbedarfshop.com
 hausture.com
 hausundwerkzeuge.store
@@ -4770,6 +4766,7 @@ justrader.com
 jutbhcv.shop
 juwelierkunst.de
 juzjtvud.shop
+jywym.com
 jyxzuas.shop
 k-apotheke.de
 k4-kulturgarten.de
@@ -4917,6 +4914,7 @@ kapitaalkern.com
 kapitalcheck.de
 kappafi.com
 kappasuomi.com
+karaffen-de.com
 karawane-handel24.de
 karedeutschland.com
 karger-agentur.de
@@ -5512,6 +5510,7 @@ luckybrand-deutschland.com
 lucyloopshop.com
 lukasplazapauls.shop
 lukeshoe.com
+luladiffusion.com
 lululemonrabatt.de
 lumerabeautyclub.com
 lumetrix-ai.com
@@ -5751,6 +5750,7 @@ medpets-de.com
 medpillstore.net
 medsmarketplace.net
 medunakpelletsgmbh.de
+medymarkt.live
 meertickets.de
 meetcurve.de
 meforys.com
@@ -6364,6 +6364,7 @@ nordsee-agrar.com
 nordstolz.com
 nordza.de
 norevia.io
+norevia-client.io
 norma-media.com
 norqitor.com
 northcapitalinvest.com
@@ -6652,7 +6653,6 @@ orlidelo.com
 orpeagroup.com
 orroshop.com
 ortovox-eu.shop
-ortovoxs.de
 oruguitashop.com
 orvendrae.com
 orynstores.com
@@ -7234,7 +7234,6 @@ rauchen-jetzt.de
 raum-lust.de
 raumduftpflegebedarf.com
 raumregel.shop
-ravenciax.shop
 raytomore.com
 razys.de
 razysshop.com
@@ -7621,6 +7620,7 @@ scharfemesser.de
 scharrer-handel.com
 schaugarten-hamilton.at
 sche.de
+scheitholz.store
 scheller-lanz-ersatzteile.de
 schellkredit.com
 schickherren.com
@@ -7737,6 +7737,7 @@ seveninter.com
 sevillafanshop.de
 sfraldruko.at
 sgaonkd.com
+sgelectrics.de
 sgelectrics24.com
 sgtruffe.com
 shaarks.com
@@ -7750,7 +7751,6 @@ shatech.de
 shebaike.com
 shellandsproutshop.com
 shevode.com
-shinehomedecor.com
 shinelampenshop.com
 shingirl.de
 shinyhair.de
@@ -8007,7 +8007,6 @@ solarytic.com
 solaryx-lumen.com
 solgarag.com
 solidewaren.com
-solidinvest.co
 solixal.com
 sollivanshop.com
 solofa.de
@@ -8332,6 +8331,7 @@ supragaming.net
 supraschuheonlineshop.de
 suprashoescanada.com
 suscap-ag.de
+suveneoutlet.com
 svitla-vip.co
 svojaljekarna.hr
 swagpflege.de
@@ -8488,7 +8488,6 @@ tfbs-shop.com
 tfipost.com
 tga-degenfeld.at
 tgrdgljt.shop
-th0manns0und.shop
 thaibizdaily.com
 thailaendischekuecheberlin.de
 thailives.com
@@ -8838,6 +8837,7 @@ trustmeds24.com
 trustmedz.com
 trustonlinepharmacy.com
 trustpharm.to
+trustpharmsonline.com
 trustss.com
 trustydealmarket.com
 truuly.de
@@ -9527,7 +9527,6 @@ xspiegel.de
 xsy198.com
 xupe.at
 xxxlutz-eu.shop
-xxxxlutz.shop
 xycmdlau.shop
 yahalom.de
 yakshart.com
@@ -9541,7 +9540,6 @@ ydconsultant.com
 yeezy.at
 yeldtlhy.shop
 yenbeauty.de
-yes-pharm.com
 yes-pills.com
 yguxodod.shop
 yinga-vital.de
