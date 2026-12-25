@@ -1,5 +1,5 @@
 # fakes
-# Last updated: 2026-12-25T13:19:51.666Z
+# Last updated: 2026-12-25T22:36:39.711Z
 # Entries: 9658
 trade-republic.acces-online.com
 webtrader.aeratiqos.com
