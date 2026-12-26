@@ -1,6 +1,6 @@
 # fakes
-# Last updated: 2026-12-26T12:39:42.056Z
-# Entries: 9670
+# Last updated: 2026-12-26T21:31:52.453Z
+# Entries: 9664
 trade-republic.acces-online.com
 webtrader.aeratiqos.com
 de1.aiinshgits.de
@@ -1073,7 +1073,6 @@ bake-store.com
 bakerrabatt.de
 bakuronel.com
 bakuronel-ai.net
-balance-leben.at
 balancecentrum.eu
 balaoofertas.com
 balenciagaireland.com
@@ -1231,6 +1230,7 @@ berichtprofi.de
 berindo.de
 berkfurnitureoutlet.com
 berlin-brennstoffe.de
+berlin-moda.de
 berlinbeardeal.de
 berliner-gartenservice.de
 berliner-laden.de
@@ -1355,7 +1355,6 @@ bienenimker.com
 bienenstock-potsdam.com
 bier-systeme.com
 bierbrausetportal.com
-biergarten-am-kuenettegraben.de
 bierundgarten.de
 biggainersalerts-members.com
 bighomelife.com
@@ -2216,7 +2215,6 @@ dampfzentrale.com
 dando.xyz
 dangotech.de
 danielius-rogovas.com
-dankers-containers.de
 danmtyshop.com
 dannerbootsdeutschland.com
 dannerdeutschland.de
@@ -3670,8 +3668,6 @@ giantfahrraderrabatt.com
 gicastores.com
 giebel-motorgeraetekg.de
 giesler-drogerie.com
-giesportaquitaine.com
-giesswein.ro
 giesswein--schuhe.com
 giesswein-outdoor.de
 giessweinca.com
@@ -4270,7 +4266,6 @@ hofman.com
 hofmannmode.de
 hoglschuhe.com
 hogslogistic-cargo.de
-hoka--shoes.com
 hoka-soldes.fr
 hokadeutschland.de
 hokalaufschuhe.at
@@ -4805,6 +4800,7 @@ kaffeetime.de
 kaffeeuhlenbusch.de
 kaffeevollautomat-kaufen.com
 kaffeezentrale-de.com
+kaffegut.de
 kagasa.com
 kagokamin.de
 kahlade.com
@@ -6037,6 +6033,7 @@ momostudioberlin.com
 mon-terroir.com
 monatrade.com
 mondialbank.com
+mondschiff.de
 monduna.de
 monexis.co
 moneyo.io
@@ -7068,7 +7065,6 @@ profiwerkzeuge-shop.com
 profiwerkzeugonline.com
 proinvest.trade
 proirononline.de
-prokitchenwaresupply.com
 prolebenklinik-igls.at
 promoprism.com
 promorin.com
@@ -8556,7 +8552,6 @@ thetrustpills.com
 theuniquebargains.com
 theurbansportsculture.com
 theurbenieus.com
-thewituka.shop
 theworkshopoflife.com
 thinkcarde.com
 thio-store.com
@@ -8650,7 +8645,6 @@ tonedo.de
 toni-greif.de
 tonies-de.com
 toniesrabattde.com
-toniesshop-de.com
 toniesspielzeug.com
 tonmann.net
 toolclearancesale.com
