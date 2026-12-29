@@ -1,6 +1,6 @@
 # fakes
-# Last updated: 2026-12-28T15:54:41.837Z
-# Entries: 9675
+# Last updated: 2026-12-29T01:36:38.985Z
+# Entries: 9676
 trade-republic.acces-online.com
 webtrader.aeratiqos.com
 de1.aiinshgits.de
@@ -1761,7 +1761,6 @@ cami-handel.de
 campenwelt.com
 camping-bewegung.com
 campingdebarf.com
-campingkuche.de
 campinglagea.com
 campinglagern.com
 campingpas.de
@@ -5537,7 +5536,6 @@ luxeinvesting.com
 luxeshelf.com
 luxevibehub.com
 luxosmart.de
-luxtious.com
 luxurioserstil.com
 luxury-shop.at
 luxurypillows.pk
@@ -5640,7 +5638,6 @@ marie-herbstkg.de
 mariela-beauty-studio.com
 mariemero-salestore.shop
 marien-apotheke-elstra.de
-marievonmallwitzverlag.de
 marinepartdepots.com
 marinerproworks.com
 marinesafetygear.com
@@ -6124,6 +6121,7 @@ mstf.de
 msw-handel.de
 mt4invest.com
 mtbandroad.com
+mtbcapitals.com
 mto-service.com
 muckbootdanmark.com
 muckbootsosterreich.at
@@ -7283,6 +7281,7 @@ regio-treuhand.de
 regional.events
 regional-events.de
 rehaubrandstore.com
+reichwahl.de
 reifen-dreyer.com
 reifenaro.com
 reifencheck.net
@@ -8310,6 +8309,7 @@ sundaynaturalshop.de
 sunkosmetikschule.de
 sunny-kids.de
 sunpaym1.world
+sunplux.com
 sunpowerprofi.de
 sunrisefundlimited.com
 sunshinedecorllc.com
@@ -9296,6 +9296,7 @@ weinbergmunchen.de
 weinekaufen.com
 weinemotionen.de
 weinesprituosen.com
+weinfreunoutlet.com
 weinfrisch.com
 weingartenamrotweinwanderweg.de
 weinlandhub.com
