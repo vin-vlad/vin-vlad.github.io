@@ -1,6 +1,6 @@
 # fakes
-# Last updated: 2027-01-01T14:43:01.170Z
-# Entries: 9677
+# Last updated: 2027-01-01T23:23:47.926Z
+# Entries: 9674
 trade-republic.acces-online.com
 webtrader.aeratiqos.com
 de1.aiinshgits.de
@@ -364,7 +364,6 @@ banking.wsboh.org
 adlsb6996.xleqvu.shop
 fr.xpoken.com
 eshop.yestonby.com
-eu.zooplusclub.com
 01crypto.com
 0el-preiswert-kaufen.de
 10xdealership.com
@@ -776,7 +775,6 @@ apexmaquinariaindustrial.com
 apharmacie.com
 aplamzelte.com
 apo-order-online.com
-apollus24.com
 apotekb213.com
 apotekrx.com
 apotheke-berlin-marzahn.de
@@ -1528,7 +1526,6 @@ boldsports.de
 boltenelion.com
 bonashelonza.com
 bongochat.de
-bongochat.me
 bonnavenegoce.com
 bonnieandbloom.com
 bonsaiexperte.com
@@ -1913,6 +1910,7 @@ cheska-lekarna.com
 chicandgo.com
 chiemgaupellets.com
 childeducationalshop.com
+chimballsas.com
 chinaworldnewstoday.com
 chinesecanadianvoice.ca
 chippewa--boots.com
@@ -3566,7 +3564,6 @@ gelvibe.de
 gemeinderosengarten.de
 geminiomnigenerator.com
 gemoneo.com
-genericeupills.com
 generika-original.com
 generika-profi.shop
 genialbau.com
@@ -3690,7 +3687,6 @@ gladiatorzoo.com
 glaeubigerid.de
 glaeubigerid-portal.de
 glamkit.shop
-glanzlampen.com
 glanzschuh.com
 glasermodehaus.de
 glassybabyofficial.shop
@@ -3763,7 +3759,6 @@ goldhandel-testsieger.de
 goldira.wiki
 goldkauf-web.de
 goldman-capital.com
-goldofficemaster.com
 goldpromocoes.com
 goldshopsejahtera.com
 goldstern-elektro.com
@@ -4594,6 +4589,7 @@ investixcrypto.com
 investly-explained.com
 investmaza.com
 investmentswiss.com
+investproai.fr
 invexxia.com
 ioneebeauty.com
 iovyshop.com
@@ -4762,7 +4758,6 @@ juntacomercialleiloeiros.com
 justrader.com
 jutbhcv.shop
 juwelierkunst.de
-juzjtvud.shop
 jywym.com
 jyxzuas.shop
 k-apotheke.de
@@ -4926,6 +4921,7 @@ kashkeman-handel.de
 kasynaonlineranking.net
 kathewohlfahrt-de.com
 katzende.de
+katzenweltde.com
 katzenweltde.de
 katzenzeithavelland.de
 kaufdeinfenster.de
@@ -5489,6 +5485,7 @@ love-roses.com
 loveideaet.click
 loveisfreedomstore.com
 loveknitzab.click
+lovelyiqar.click
 lovethefleamarket.com
 loveylvioa.com
 lovingtanonline.com
@@ -5651,6 +5648,7 @@ markeat.net
 markenboss.de
 market2trade.com
 marketbarogmbh.de
+marketct.com
 marketing-research.net
 marketoptions.com
 markets-capital.com
@@ -6319,6 +6317,7 @@ nexonmarkets.com
 nexsource.de
 next-neu.de
 nextbinary.com
+nextchain.at
 nexusbids.com
 nexussolaraus.com
 nexuswebshop.com
@@ -6353,7 +6352,6 @@ nobulprojectnederland.me
 nochesolar.com
 noctiviostore.com
 nogentais.finance
-nookgobay.com
 nookhavenz.com
 nord-hand.com
 nordbeinordost.de
@@ -6975,7 +6973,6 @@ poolchlorrabatt.com
 poolcleaningfortmyersfl.com
 pooldayshop.shop
 pooldealsus.com
-poolfreunde.com
 poolheaterpump.com
 poollogin.com
 poolsaunasupply.com
@@ -7035,6 +7032,7 @@ priceslash.shop
 pridesaunaclub.com
 prima-sport.de
 primalekarna.com
+primavo24.de
 prime-analytics.de
 prime-deutschland.com
 prime-smog.com
@@ -7063,7 +7061,6 @@ procyclist.de
 prodiviagroup.com
 produceshop.de
 produit-structure.com
-prof-vet.com
 profi-entruempelung.at
 profibikes.de
 profibrennde.com
@@ -7211,7 +7208,6 @@ raetzmodellbau.de
 ragwearaustria.com
 rainer-baumarkt.de
 rainer-wunderlich.shop
-raisefx.com
 rakaa24.de
 ramo-investezza.com
 ranari.de
@@ -8173,6 +8169,7 @@ start-developing.de
 start-ledger.at
 startmarkets.com
 startoptions.com
+startrade.co
 stationeryoptimal.com
 stattkaffeegottesdienst.de
 statz-haushaltprodukte.de
